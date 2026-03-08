@@ -1,0 +1,2 @@
+This project is currently set up with Firebase and can later be deployed with Firebase Hosting.
+No Vercel-specific setup has been added.

@@ -1,0 +1,9 @@
+TODO before final portfolio publish:
+- Take dashboard screenshot
+- Take filters screenshot
+- Take players screenshot
+- Create GitHub repo
+- Push code to GitHub
+- Replace README clone URL
+- Add GitHub link to ePortfolio
+- Add live demo link later if deployed
